@@ -4,5 +4,5 @@ it's content with memory offsets, hexadecimal values, and ASCII representation.
 How to run:
 Just type make in your terminal.
 
-How to clean you folder:
+How to clean your folder:
 Just type make clean in your terminal.
